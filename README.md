@@ -32,8 +32,8 @@ Không cần làm gì. Mỗi lần mở, KuLogin kiểm tra bản mới nhất �
 
 Không có mạng hoặc tải lỗi: app chạy tiếp bản đang có, lần mở sau sẽ thử lại.
 
-Xem phiên bản đang dùng: chuột phải `KuLogin.exe` → **Properties** → **Details**, hoặc so
-với ghi chú phát hành.
+Phiên bản đang dùng là phiên bản trong tên file zip đã tải lần cuối; sau khi tự cập nhật,
+đó là bản `Latest` trên trang Releases.
 
 ## Cập nhật thủ công
 
